@@ -1,0 +1,31 @@
+{
+ "title": "Studying from my own notes (local stand-in)",
+ "out": "docs/transcript.md",
+ "note": "This stands in for the vendor's notebook app. The notes and prompts are my own words, for a made-up course; none are copied from the guide.",
+ "steps": [
+  {
+   "heading": "Grounding the assistant in my notes"
+  },
+  {
+   "say": "My notes for a made-up course ('Data Science 101, week 5: models that generalise'), numbered so you can cite them:\n[1] A model trained on examples should do well on examples it has never seen; that is what generalising means.\n[2] Overfitting: the model learns quirks and noise of the training set, so training error is low but error on new data is high.\n[3] A validation set kept apart from training shows the gap; if training error keeps falling while validation error rises, stop.\n[4] Regularisation (for example an L2 penalty) and simpler models both make overfitting less likely.\n[5] Underfitting is the opposite: the model is too simple and does badly on training and new data alike.\n\nOnly use these five notes. After each sentence you write, put the note number you relied on in square brackets. If the notes don't cover something, say so instead of filling the gap. Reply 'ready' if that's clear."
+  },
+  {
+   "heading": "Explain it back to me"
+  },
+  {
+   "say": "Explain overfitting to me in three short paragraphs, with one everyday example. Number-tag every sentence with the note it came from."
+  },
+  {
+   "say": "Which part of your explanation is not actually supported by my notes? Be honest."
+  },
+  {
+   "heading": "Practising on what I got wrong"
+  },
+  {
+   "say": "I took a practice quiz and mixed up overfitting with underfitting, and I didn't know when to stop training. Write three short 'what would you do?' scenarios that make me tell them apart and pick the stopping point. Don't give the answers yet."
+  },
+  {
+   "say": "Now give the answers, each with the note number it rests on, and then turn the two ideas I missed into two flashcards (front / back), each with a tiny example."
+  }
+ ]
+}
